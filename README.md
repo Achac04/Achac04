@@ -10,7 +10,7 @@ Software Developer & Data Analyst based in Calgary, AB. I build things that are 
 
 🌱 Drawn to bootstrapped, low-capital business models — most of my side projects are built to actually run, not just sit in a repo.
 
-🔗 Portfolio & case studies: [Andres Chacon Portfolio](andres-chacon-portfolio.netlify.app)
+🔗 Portfolio & case studies: [andres-chacon-portfolio.netlify.app](https://andres-chacon-portfolio.netlify.app)
 
 ## Featured projects
 
@@ -24,4 +24,4 @@ Software Developer & Data Analyst based in Calgary, AB. I build things that are 
 
 ## Let's connect
 
-[Portfolio](andres-chacon-portfolio.netlify.app) · [LinkedIn](https://linkedin.com/in/acchacon) · acchacon04@gmail.com
+[Portfolio](https://andres-chacon-portfolio.netlify.app) · [LinkedIn](https://linkedin.com/in/acchacon) · acchacon04@gmail.com
