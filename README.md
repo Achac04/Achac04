@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Andrés 👋
 
-<!--
-**Achac04/Achac04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer & Data Analyst based in Calgary, AB. I build things that are useful enough to ship and interesting enough to put in a portfolio.
 
-Here are some ideas to get you started:
+💼 Currently building production features for an ed-tech platform and a sports-tech marketplace startup.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Full-stack: React/Next.js on the front end, Node/SQL/Python underneath.
+
+📊 Also do data analysis — Python, SQL, Power BI — when the question is "what do these numbers mean."
+
+🌱 Drawn to bootstrapped, low-capital business models — most of my side projects are built to actually run, not just sit in a repo.
+
+🔗 Portfolio & case studies: [andreschaconportfolio.vercel.app](https://andreschaconportfolio.vercel.app)
+
+## Featured projects
+
+**[Coffee Chain Sales Analysis](https://github.com/Achac04/coffee-chain-sales-analysis)** — End-to-end analytics project: Python for data generation/cleaning, SQL for business questions, Power BI for the dashboard. `Python` `SQL` `Power BI` `pandas`
+
+**[Roomifi](https://github.com/Achac04/Roomifi)** — Turns 2D floor plans into AI-generated interior renders — Gemini vision, multi-model image generation with fallbacks. `React` `TypeScript` `Vite` `Tailwind`
+
+**[Lumino](https://github.com/Achac04/Lumino)** — Next.js prototype for a lighting brand — filterable catalog, slide-out cart, multi-step checkout, with a written case study. `Next.js` `TypeScript`
+
+**[AutoFlow](https://github.com/Achac04/autoflow-performance-landing-page)** — Performance-first dealership landing page built around Core Web Vitals. `Next.js` `Tailwind` `Performance`
+
+## Let's connect
+
+[Portfolio](https://andreschaconportfolio.vercel.app) · [LinkedIn](https://linkedin.com/in/acchacon) · acchacon04@gmail.com
