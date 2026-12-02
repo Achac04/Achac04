@@ -24,4 +24,4 @@ Software Developer & Data Analyst based in Calgary, AB. I build things that are 
 
 ## Let's connect
 
-[Portfolio](https://andreschaconportfolio.vercel.app) · [LinkedIn](https://linkedin.com/in/acchacon) · acchacon04@gmail.com
+[Portfolio](andres-chacon-portfolio.netlify.app) · [LinkedIn](https://linkedin.com/in/acchacon) · acchacon04@gmail.com
