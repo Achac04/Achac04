@@ -16,11 +16,11 @@ Software Developer & Data Analyst based in Calgary, AB. I build things that are 
 
 **[Coffee Chain Sales Analysis](https://github.com/Achac04/coffee-chain-sales-analysis)** — End-to-end analytics project: Python for data generation/cleaning, SQL for business questions, Power BI for the dashboard. `Python` `SQL` `Power BI` `pandas`
 
-**[Roomifi](https://github.com/Achac04/Roomifi)** — Turns 2D floor plans into AI-generated interior renders — Gemini vision, multi-model image generation with fallbacks. `React` `TypeScript` `Vite` `Tailwind`
+**[Roomifi](https://github.com/Achac04/Roomifi)** · [Live demo](https://roomifi.netlify.app/) — Turns 2D floor plans into AI-generated interior renders — Gemini vision, multi-model image generation with fallbacks. `React` `TypeScript` `Vite` `Tailwind`
 
-**[Lumino](https://github.com/Achac04/Lumino)** — Next.js prototype for a lighting brand — filterable catalog, slide-out cart, multi-step checkout, with a written case study. `Next.js` `TypeScript`
+**[Lumino](https://github.com/Achac04/Lumino)** · [Live demo](https://lumino-webpage.netlify.app/) — Next.js prototype for a lighting brand — filterable catalog, slide-out cart, multi-step checkout, with a written case study. `Next.js` `TypeScript`
 
-**[AutoFlow](https://github.com/Achac04/autoflow-performance-landing-page)** — Performance-first dealership landing page built around Core Web Vitals. `Next.js` `Tailwind` `Performance`
+**[AutoFlow](https://github.com/Achac04/autoflow-performance-landing-page)** · [Live demo](https://northstart-autoflow.netlify.app/) — Performance-first dealership landing page built around Core Web Vitals. `Next.js` `Tailwind` `Performance`
 
 ## Let's connect
 
